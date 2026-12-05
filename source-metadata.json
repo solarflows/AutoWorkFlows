@@ -1,0 +1,11 @@
+{
+  "version": "202612042204",
+  "geoip_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612042204/geoip.dat",
+  "geosite_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612042204/geosite.dat",
+  "geoip_api_sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
+  "geosite_api_sha256": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4",
+  "geoip_sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
+  "geosite_sha256": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4",
+  "geoview_version": "0.2.6",
+  "geoview_sha256": "fbd309ba28f36f72c9f3c6a33b87c43136199164215fb7efbab289329193c722"
+}
